@@ -248,6 +248,7 @@
 
 <details>
 
+-   [`2a40573`](https://github.com/stdlib-js/stdlib/commit/2a4057373e7e6440dd07421aa9e3c06b5a6e4704) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/cosqi` [(#17252)](https://github.com/stdlib-js/stdlib/pull/17252) _(by Philipp Burckhardt)_
 -   [`1d08119`](https://github.com/stdlib-js/stdlib/commit/1d08119d6da709723cc97bd1b55f74e51129a36b) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/rfftf` [(#17253)](https://github.com/stdlib-js/stdlib/pull/17253) _(by Philipp Burckhardt)_
 -   [`fad765a`](https://github.com/stdlib-js/stdlib/commit/fad765a38e13d0f10bbc122c974d60cce6d67289) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/rffti` [(#17272)](https://github.com/stdlib-js/stdlib/pull/17272) _(by Philipp Burckhardt)_
 -   [`62f4966`](https://github.com/stdlib-js/stdlib/commit/62f49668bfba6400506faf29ed1c142ed9d78365) - **test:** read integer factors via `Uint32Array` view [(#16523)](https://github.com/stdlib-js/stdlib/pull/16523) _(by Philipp Burckhardt, Gunj Joshi)_
