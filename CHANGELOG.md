@@ -248,6 +248,7 @@
 
 <details>
 
+-   [`1d08119`](https://github.com/stdlib-js/stdlib/commit/1d08119d6da709723cc97bd1b55f74e51129a36b) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/rfftf` [(#17253)](https://github.com/stdlib-js/stdlib/pull/17253) _(by Philipp Burckhardt)_
 -   [`fad765a`](https://github.com/stdlib-js/stdlib/commit/fad765a38e13d0f10bbc122c974d60cce6d67289) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/rffti` [(#17272)](https://github.com/stdlib-js/stdlib/pull/17272) _(by Philipp Burckhardt)_
 -   [`62f4966`](https://github.com/stdlib-js/stdlib/commit/62f49668bfba6400506faf29ed1c142ed9d78365) - **test:** read integer factors via `Uint32Array` view [(#16523)](https://github.com/stdlib-js/stdlib/pull/16523) _(by Philipp Burckhardt, Gunj Joshi)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
