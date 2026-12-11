@@ -248,6 +248,7 @@
 
 <details>
 
+-   [`206ae07`](https://github.com/stdlib-js/stdlib/commit/206ae07508a6707fa2baa912d1b52a6665b59bde) - **docs:** update examples [(#17328)](https://github.com/stdlib-js/stdlib/pull/17328) _(by stdlib-bot)_
 -   [`5e2cdeb`](https://github.com/stdlib-js/stdlib/commit/5e2cdeb41e3c67a161fdb60578362d4e04dd3db9) - **docs:** update examples [(#17327)](https://github.com/stdlib-js/stdlib/pull/17327) _(by stdlib-bot)_
 -   [`a581875`](https://github.com/stdlib-js/stdlib/commit/a581875269bf3bfde333d7d2de5cd2f37d265603) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/generic/sinqi` [(#17300)](https://github.com/stdlib-js/stdlib/pull/17300) _(by Philipp Burckhardt)_
 -   [`74e0a94`](https://github.com/stdlib-js/stdlib/commit/74e0a94aeafcaf582a93aaca2c41c30a06c5013a) - **docs:** use dedicated zero-dimensional tensor constructor in `fft/base/fftpack/ndarray/float64/cosqi` [(#17101)](https://github.com/stdlib-js/stdlib/pull/17101) _(by Philipp Burckhardt)_
